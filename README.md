@@ -61,7 +61,6 @@ Raw Reviews
 ├── README.md
 ├── PROJECT_HANDOFF.md        # Handoff notes and known issues
 ├── PPT_CONTENT.md            # Slide-by-slide presentation content
-├── DEMO_SCRIPT.md            # 5-minute live demo walkthrough
 ├── data/
 │   ├── sample_reviews.csv    # 500 real Amazon Cell Phone & Accessories reviews
 │   └── eval_set.csv          # 149 hand-labeled sentences for evaluation

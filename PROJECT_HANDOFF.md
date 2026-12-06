@@ -23,7 +23,6 @@ Automatic Opinion Summarization from Amazon product reviews. Given a CSV of revi
 | Evaluation (`eval/evaluate.py`) | ✅ Ready — `eval_set.csv` has 149 hand-labeled sentences |
 | `data/eval_set.csv` | ✅ 149 sentences labeled — ready to run `eval/evaluate.py` |
 | `PPT_CONTENT.md` | ✅ 13 slides with real numbers |
-| `DEMO_SCRIPT.md` | ✅ 5-minute walkthrough |
 
 ---
 
@@ -98,7 +97,7 @@ To add a new product category, add an entry to `CATEGORY_LEXICONS` in `src/aspec
 |-------|----------|-------|
 | Noun-chunk discovery surfaces noisy aspects | Low | "iphone", "charger", "reviewer" appear as discovered aspects for phone case reviews — extend the `STOPLIST` in `aspects.py` |
 | Negative summary still has minor title-case artifacts | Low | From CAPS normalization; BART output inherits casing from input |
-| CPU runtime ~116s for 500 reviews | Low | Acceptable for demo; a GPU would cut it to ~10s |
+| CPU runtime ~116s for 500 reviews | Low | Acceptable on a laptop; a GPU would cut it to ~10s |
 | `TRANSFORMERS_OFFLINE=1` required in sandboxed/offline environments | Low | Without it, transformers library makes unnecessary HEAD requests to HuggingFace |
 | SST-2 baseline trains on binary data, eval on 3-class | Medium | Baseline maps low-confidence predictions to NEUTRAL — macro-F1 will penalise this |
 
@@ -121,7 +120,6 @@ To add a new product category, add an entry to `CATEGORY_LEXICONS` in `src/aspec
 | `data/sample_reviews.csv` | 500 Amazon Cell Phone & Accessories reviews (McAuley-Lab/Amazon-Reviews-2023) |
 | `data/eval_set.csv` | 149 hand-labeled sentences (55 negative / 54 positive / 40 neutral) |
 | `PPT_CONTENT.md` | Slide content (13 slides). Replace `[YOUR NAME]` on slide 1 before presenting |
-| `DEMO_SCRIPT.md` | Step-by-step 5-minute demo walkthrough |
 
 ---
 
